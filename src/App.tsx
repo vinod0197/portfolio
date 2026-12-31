@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import "./App.css";
+import VinodChatbot from "./components/VinodChatbot";
 
 const navigation = [
   { label: "Home", href: "#home" },
@@ -927,6 +928,7 @@ function App() {
           © {new Date().getFullYear()} Vinod Kumar. All rights reserved.
         </span>
       </footer>
+      <VinodChatbot />
     </main>
   );
 }

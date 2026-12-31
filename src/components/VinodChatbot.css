@@ -1,0 +1,316 @@
+
+.vinod-chatbot {
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  z-index: 1000;
+  font-family: "Manrope", sans-serif;
+}
+
+.vinod-chat-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 0 19px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  color: white;
+  background: linear-gradient(135deg, #8056df, #6355d9);
+  box-shadow: 0 8px 30px rgba(113, 80, 218, 0.4);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform 0.2s ease;
+}
+
+.vinod-chat-toggle:hover {
+  transform: translateY(-3px);
+}
+
+.vinod-chat-toggle.chat-toggle-open {
+  width: 52px;
+  height: 52px;
+  min-height: 52px;
+  padding: 0;
+}
+
+.vinod-chat-window {
+  position: absolute;
+  right: 0;
+  bottom: 72px;
+  display: flex;
+  flex-direction: column;
+  width: 370px;
+  height: 540px;
+  max-height: calc(100dvh - 115px);
+  overflow: hidden;
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  border-radius: 17px;
+  background: #111119;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.55);
+  animation: vinod-chat-appear 0.22s ease-out;
+}
+
+@keyframes vinod-chat-appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.vinod-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(110deg, #211b35, #151522);
+}
+
+.vinod-chat-avatar,
+.vinod-message-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.18);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 11px;
+}
+
+.vinod-chat-avatar {
+  width: 42px;
+  height: 42px;
+}
+
+.vinod-chat-heading {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vinod-chat-heading strong {
+  color: white;
+  font-size: 14px;
+}
+
+.vinod-chat-heading span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #aaa6bb;
+  font-size: 10px;
+}
+
+.vinod-chat-heading i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #67e8a6;
+}
+
+.vinod-chat-close {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 0;
+  border-radius: 8px;
+  color: #aaa6bb;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vinod-chat-close:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.vinod-chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 20px 15px;
+  scrollbar-width: thin;
+  scrollbar-color: #51436f transparent;
+}
+
+.vinod-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 95%;
+}
+
+.vinod-message-user {
+  align-self: flex-end;
+}
+
+.vinod-message-bot {
+  align-self: flex-start;
+}
+
+.vinod-message-avatar {
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+}
+
+.vinod-message-content {
+  padding: 11px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: #1b1a27;
+}
+
+.vinod-message-user .vinod-message-content {
+  border-color: rgba(167, 139, 250, 0.2);
+  background: rgba(139, 92, 246, 0.17);
+}
+
+.vinod-message-content p {
+  margin: 0;
+  color: #d5d2df;
+  font-size: 11px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.vinod-chat-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  color: #a78bfa;
+  background: transparent;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.vinod-chat-link:hover {
+  color: #67e8f9;
+}
+
+.vinod-chat-suggestions {
+  padding: 11px 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.vinod-chat-suggestions > span {
+  color: #777486;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: 1px;
+}
+
+.vinod-chat-suggestions > div {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 9px 0 3px;
+  scrollbar-width: none;
+}
+
+.vinod-chat-suggestions button {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 20px;
+  color: #c8c3d7;
+  background: rgba(139, 92, 246, 0.07);
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.vinod-chat-suggestions button:hover {
+  border-color: #a78bfa;
+  color: white;
+}
+
+.vinod-chat-form {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.vinod-chat-form input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  padding: 0 13px;
+  outline: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9px;
+  color: white;
+  background: #1b1a27;
+  font: 11px "Manrope", sans-serif;
+}
+
+.vinod-chat-form input:focus {
+  border-color: rgba(167, 139, 250, 0.65);
+}
+
+.vinod-chat-form input::placeholder {
+  color: #777486;
+}
+
+.vinod-chat-form button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 9px;
+  color: white;
+  background: #7556d7;
+  cursor: pointer;
+}
+
+.vinod-chat-form button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.vinod-chat-footer {
+  padding: 0 12px 11px;
+  color: #696678;
+  text-align: center;
+  font-size: 9px;
+}
+
+@media (max-width: 480px) {
+  .vinod-chatbot {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .vinod-chat-window {
+    position: fixed;
+    right: 10px;
+    bottom: 78px;
+    left: 10px;
+    width: auto;
+    height: min(540px, calc(100dvh - 100px));
+    max-height: none;
+  }
+
+  .vinod-chat-toggle {
+    min-height: 52px;
+    padding: 0 15px;
+  }
+}
