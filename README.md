@@ -1,75 +1,83 @@
-# React + TypeScript + Vite
+# Vinod Kumar — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Senior Full Stack Engineer | React.js · Node.js · Python**
 
-Currently, two official plugins are available:
+Welcome to my personal developer portfolio! This repository contains the source code for my portfolio website, showcasing my professional experience, technical skills, selected projects, and engineering journey.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Portfolio:** [https://vinod0197.github.io/portfolio/](https://vinod0197.github.io/portfolio/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About Me
 
-## Expanding the ESLint configuration
+I'm Vinod Kumar, a Senior Full Stack Engineer based in Bengaluru, India, with 5+ years of experience in software development.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+I specialize in building responsive frontend applications, scalable backend services, REST APIs, and enterprise software solutions.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+My technical interests include full-stack engineering, software architecture, automation, and AI-powered applications.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Technical Skills
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Frontend**
+- React.js
+- TypeScript
+- JavaScript
+- Redux and React Hooks
+- HTML5 and CSS3
+- Material UI
 
-```
+**Backend**
+- Node.js
+- Python
+- FastAPI
+- REST API Development
+- JWT Authentication
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+**Database & Tools**
+- PostgreSQL
+- SQLAlchemy
+- Alembic
+- Git and GitHub
+- Docker and Docker Compose
+- Azure DevOps
+- Pytest
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Featured Project
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### NEXUS AI — Enterprise Workflow Management Platform
 
-```
+A personal full-stack project focused on workflow management, execution orchestration, enterprise access control, and human-in-the-loop approvals.
+
+**Technology Stack:** React, TypeScript, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker.
+
+**Key Implementations:**
+- Organization-based multi-tenancy and role-based access control.
+- Workflow execution management and lifecycle tracking.
+- Human-in-the-loop execution and action approvals.
+- Pause and resume execution with workflow configuration snapshots.
+- Audit logging with sanitization, correlation IDs, and hash-chain integrity.
+- Organization-scoped dashboard and execution metrics.
+
+**Repository:** [NEXUS AI](https://github.com/vinod0197/NEXUS-AI)
+
+## Professional Experience
+
+- **Infinite Computer Solutions** — Senior Software Engineer
+- **Techno Consulting Services** — Software Engineer
+- **Tata Consultancy Services** — Associate Software Engineer
+- **KatVTech** — Junior Software Developer
+
+For detailed experience and project information, visit my portfolio.
+
+## Connect With Me
+
+- **GitHub:** [github.com/vinod0197](https://github.com/vinod0197)
+- **LinkedIn:** [Vinod Kumar](https://www.linkedin.com/in/vinod-kumar-bba69b183/)
+- **Email:** [vinodzeroone@gmail.com](mailto:vinodzeroone@gmail.com)
+- **Portfolio:** [vinod0197.github.io/portfolio](https://vinod0197.github.io/portfolio/)
+
+---
+
+*Designed and developed with React, TypeScript, Vite, and Framer Motion.*
+
+© 2026 Vinod Kumar. All rights reserved.
